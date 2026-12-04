@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- An error of the site's own function names its code's page in the
+  Petiole docs, `https://platform.petiole.pro/docs/errors/<code>`, as the
+  API's errors do since 4 December 2026; it named `docs.petiole.pro`, a
+  host that never answered.
+
 ## 0.1.0 (2026-11-08)
 
 - First release: the leaf detector on a photo, dropped, chosen or taken

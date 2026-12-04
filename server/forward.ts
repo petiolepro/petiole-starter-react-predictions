@@ -152,7 +152,7 @@ function apiUrl(base: string, route: Route, request: Request): string {
 /** An error of this site's own, shaped as the API's (problem details). */
 export function problem(status: number, code: string, title: string, requestId: string): Response {
   return Response.json(
-    { type: `https://docs.petiole.pro/errors/${code}`, title, status, code, requestId },
+    { type: `https://platform.petiole.pro/docs/errors/${code}`, title, status, code, requestId },
     {
       status,
       headers: {

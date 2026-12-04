@@ -159,7 +159,7 @@ describe("forward", () => {
   });
 
   it("passes the API's problem on as it is, with the headers the page needs", async () => {
-    const problem = { type: "https://docs.petiole.pro/errors/model_starting", title: "Starting", status: 503, code: "model_starting", requestId: "req_1" };
+    const problem = { type: "https://platform.petiole.pro/docs/errors/model_starting", title: "Starting", status: 503, code: "model_starting", requestId: "req_1" };
     const { fetch } = api(
       () =>
         new Response(JSON.stringify(problem), {
